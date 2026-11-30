@@ -1,52 +1,79 @@
-# Hi, I'm edremy
+# Hello, edremy here👋
 
-C++/Qt developer exploring AI Agent, RAG, and AI-assisted software engineering.
+[中文版本](./README.md)
 
-I'm an undergraduate at China University of Geosciences (Wuhan).  
-I build desktop applications, data/LLM workflows, and project-level AI coding workflows with tests and documentation.
+## Skills
 
-## Focus
+- I have experience with **AI-assisted development** across multiple projects and have used coding agents and models from several providers. I'm familiar with prompt engineering, context engineering, and Skills.
+- For **C++/Qt client development**, I'm familiar with common C++ features, Qt Widgets, model/view, Graphics View, signals and slots, and event handling.
+- My **LLM application engineering** experience includes building an agent-based platform for news aggregation and analysis and implementing multi-stage workflows and few-shot prompting.
 
-- C++ / Qt desktop applications: MVC, Qt model/view, QGraphicsView, Qt Test, CMake
-- AI Agent / LLM applications: multi-stage workflows, prompt engineering
-- AI-assisted engineering: Codex, Claude Code, AGENTS.md, Context Pack, automated validation
+## Utilities
 
-## Featured Projects
+### [edremy's One More PIN](https://github.com/edremy-Ohagi/mirror-shard)
 
-### Qt TypeGame
+2026.11
 
-A C++17 / Qt5 desktop typing game with Apple and Space modes.
+- A local PIN logging tool for Windows built with HTML, CSS, JavaScript, and PowerShell.
+- A personal utility project. I used Codex with GPT-6.1 Sol to assist with most of the development. See below for details.
+- Core features include random selection, looking up and editing records, and a 24-hour cooldown.
+- AI helped with the main development work, testing, and publishing a sanitized release. The portable version launches with a double-click after extraction. Its data is stored in the same folder and moves with it.
 
-Highlights:
-- Built a 212-file Qt project with MVC architecture and shared common services.
-- Separated model logic from QWidget so GUI and CLI JSON tests reuse the same core logic.
-- Integrated SiliconFlow LLM reward words with fallback to local Wordbank.
-- Added Qt Test / CTest / cppcheck / coverage checks for reproducible validation.
+### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/energy-sphere)
 
-### Energy News Agent Platform 
+2026.11
 
-(Currently private)
+- A local Arknights clue exchange ledger built with Python, PySide6, and SQLite.
+- A personal utility project. I used Codex to assist with the main development work, UI iteration, and testing.
+- Core features include tracking clues received and sent, sorting by balance, managing inactive and lost friends, a free-form memo, and backup and restore.
+- Data stays on the local machine. The portable Windows version supports legacy text imports and includes interface screenshots, fictional examples, and a release without personal data.
 
-An AI-assisted information processing platform for energy, policy, and research news.
+## Corporate Bootcamp and Internship Projects
 
-Highlights:
-- Built a pipeline from crawling, deduplication, vectorization, LLM analysis, feedback, to weekly reports.
-- Designed P0-P4 staged AI workflow for filtering, classification, scoring, and ranking.
-- Used Feapder, FastAPI, PostgreSQL, Redis, pgvector, BGE-M3, Docker.
+### Energy News Agent Platform
 
-### AI-assisted Engineering Practice
+2026.03 ~ 2026.05
 
-Project-level workflow for using coding agents in real repositories.
+- An AI-assisted information processing platform for policy and research news in the energy sector.
+- A project delivered during an internship. I used Claude Code with Opus 4.6 / GLM-4.7 to assist with most of the development.
+- I developed web crawlers, added data deduplication and agent workflows, designed prompts for scoring, and implemented aggregation and grouping of similar news items. For weekly reports, I implemented article selection, editing, and generation. I deployed the platform with Docker.
 
-Highlights:
-- Wrote AGENTS.md to define architecture rules, task routing, anti-patterns, and validation commands.
-- Built Context Pack documents for TypeGame: architecture, tasks, acceptance criteria, style guide, assets manifest.
-- Used automated checks such as CTest, CLI JSON tests, smoke scripts, and crawler sampling reports.
+### [Qt TypeGame](https://github.com/edremy-Ohagi/Qt-TypeGame)
 
-## Tech Stack
+2026.05
 
-C++17, Qt5/Qt6, Git
+- A desktop typing game built with C++ and Qt5, featuring two games, Apple and Space. It uses an MVC-like architecture based on Qt model/view.
+- A bootcamp capstone project. I used Codex with GPT-5.5 to assist with most of the development.
+
+## Other Practice Projects
+
+### [Qt-LabSchedulingSystem](https://github.com/edremy-Ohagi/Qt-LabSchedulingSystem)
+
+2024.07 ~ 2024.08
+
+- A C++/Qt desktop application for scheduling classes in computer labs. It supports scheduling, statistics, and saving data. It uses the Qt model/view architecture.
+- A course project. I wrote all the code myself, with 0% AI-generated code.
+
+### [Qt-VectorPainter](https://github.com/edremy-Ohagi/Qt-VectorPainter)
+
+2024.07 ~ 2024.08
+
+- A C++/Qt desktop application for vector drawing. It supports drawing and saving basic shapes, as well as changing colors and line widths. It uses the Qt Graphics View architecture.
+- A course project. I wrote all the code myself, with 0% AI-generated code.
+
+### [air-quality-stats](https://github.com/edremy-Ohagi/air-quality-stats)
+
+2024.01
+
+- A C++ command-line program for air quality statistics. It supports basic data loading, range queries, statistics based on specified criteria, and filtering.
+- A course project. I wrote all the code myself, with 0% AI-generated code.
+
 <!--
+## Tech Stack 🛠️
+
+C++17, Qt5 / Qt6, Git, Python, Feapder
+
+
 ## Contact
 
 - Email: edremy@qq.com
