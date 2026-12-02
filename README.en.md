@@ -4,29 +4,29 @@
 
 ## Skills
 
-- I have experience with **AI-assisted development** across multiple projects and have used coding agents and models from several providers. I'm familiar with prompt engineering, context engineering, and Skills.
-- For **C++/Qt client development**, I'm familiar with common C++ features, Qt Widgets, model/view, Graphics View, signals and slots, and event handling.
+- I regularly use **AI-assisted development** in projects and have tried coding agents and models from several providers. I'm familiar with prompt engineering, context engineering, Skills, subagents, and other common coding agent features.
+- For **C++/Qt client development**, I've practiced common C++ features, Qt Widgets, model/view, Graphics View, signals and slots, and event handling in projects without AI assistance.
 - My **LLM application engineering** experience includes building an agent-based platform for news aggregation and analysis and implementing multi-stage workflows and few-shot prompting.
 
 ## Utilities
+
+### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/energy-sphere)
+
+2026.11
+
+- An Arknights clue exchange recorder built with Python, PySide6, and SQLite.
+- A personal utility project. I used Codex with GPT-6.1 Sol to assist with the development. See below for details.
+- Core features include tracking clues received from and sent to friends, sorting by balance, and managing inactive friends and friendship status.
+- AI helped with the main development work, UI iteration, and 19 automated tests. Data is stored locally, with support for legacy text imports and a portable Windows version. Interface screenshots, fictional examples, and a sanitized release are provided.
 
 ### [edremy's One More PIN](https://github.com/edremy-Ohagi/mirror-shard)
 
 2026.11
 
 - A local PIN logging tool for Windows built with HTML, CSS, JavaScript, and PowerShell.
-- A personal utility project. I used Codex with GPT-6.1 Sol to assist with most of the development. See below for details.
+- A personal utility project. I used Codex with GPT-6.1 Sol to assist with the development. See below for details.
 - Core features include random selection, looking up and editing records, and a 24-hour cooldown.
 - AI helped with the main development work, testing, and publishing a sanitized release. The portable version launches with a double-click after extraction. Its data is stored in the same folder and moves with it.
-
-### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/energy-sphere)
-
-2026.11
-
-- A local Arknights clue exchange ledger built with Python, PySide6, and SQLite.
-- A personal utility project. I used Codex to assist with the main development work, UI iteration, and testing.
-- Core features include tracking clues received and sent, sorting by balance, managing inactive and lost friends, a free-form memo, and backup and restore.
-- Data stays on the local machine. The portable Windows version supports legacy text imports and includes interface screenshots, fictional examples, and a release without personal data.
 
 ## Corporate Bootcamp and Internship Projects
 
@@ -51,14 +51,14 @@
 
 2024.07 ~ 2024.08
 
-- A C++/Qt desktop application for scheduling classes in computer labs. It supports scheduling, statistics, and saving data. It uses the Qt model/view architecture.
+- A C++/Qt6 desktop application for scheduling classes in computer labs. It supports scheduling, statistics, and saving data. It uses the Qt model/view architecture.
 - A course project. I wrote all the code myself, with 0% AI-generated code.
 
 ### [Qt-VectorPainter](https://github.com/edremy-Ohagi/Qt-VectorPainter)
 
 2024.07 ~ 2024.08
 
-- A C++/Qt desktop application for vector drawing. It supports drawing and saving basic shapes, as well as changing colors and line widths. It uses the Qt Graphics View architecture.
+- A C++/Qt6 desktop application for vector drawing. It supports drawing and saving basic shapes, as well as editing shape properties. It uses the Qt Graphics View architecture.
 - A course project. I wrote all the code myself, with 0% AI-generated code.
 
 ### [air-quality-stats](https://github.com/edremy-Ohagi/air-quality-stats)
@@ -67,6 +67,20 @@
 
 - A C++ command-line program for air quality statistics. It supports basic data loading, range queries, statistics based on specified criteria, and filtering.
 - A course project. I wrote all the code myself, with 0% AI-generated code.
+
+## In Development
+```
+## Game Tools
+### (DMM game assistant)
+## Game Mods
+### (MO3 AI-assisted control) (Mo3-it-takes-you-and-AI)
+## Utilities
+### Gacha statistics recorder (for personal use; may not match other excellent open-source projects)
+### Tier list maker (for personal use; may not match other excellent open-source projects)
+## Other
+### Personal blog
+
+```
 
 <!--
 ## Tech Stack 🛠️
