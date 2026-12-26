@@ -10,7 +10,7 @@
 
 ## 小工具
 
-### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/energy-sphere)
+### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/edremys-arknights-clue-recorder)
 
 2026.11
 
@@ -19,7 +19,7 @@
 - 核心功能：好友收送记录、差值排序、不活跃与好友关系管理。
 - AI 辅助完成主要开发、界面迭代和 19 项自动化测试。数据保存在本地，支持旧文本导入与 Windows 便携运行；提供界面截图、虚构示例和脱敏发行包。
 
-### [edremy's One More PIN](https://github.com/edremy-Ohagi/mirror-shard)
+### [edremy's One More PIN](https://github.com/edremy-Ohagi/edremys-one-more-pin)
 
 2026.11
 

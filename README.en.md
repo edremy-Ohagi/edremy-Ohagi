@@ -10,7 +10,7 @@
 
 ## Utilities
 
-### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/energy-sphere)
+### [edremy's Arknights Clue Recorder](https://github.com/edremy-Ohagi/edremys-arknights-clue-recorder)
 
 2026.11
 
@@ -19,7 +19,7 @@
 - Core features include tracking clues received from and sent to friends, sorting by balance, and managing inactive friends and friendship status.
 - AI helped with the main development work, UI iteration, and 19 automated tests. Data is stored locally, with support for legacy text imports and a portable Windows version. Interface screenshots, fictional examples, and a sanitized release are provided.
 
-### [edremy's One More PIN](https://github.com/edremy-Ohagi/mirror-shard)
+### [edremy's One More PIN](https://github.com/edremy-Ohagi/edremys-one-more-pin)
 
 2026.11
 
